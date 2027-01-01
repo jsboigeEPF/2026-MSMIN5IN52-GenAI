@@ -76,6 +76,8 @@ Créer un banc de tests de sorties structurées : schémas imbriqués, contraint
 
 **CoursIA** : [Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Production Patterns](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-09-Production_Patterns-Python.ipynb) · [Évaluation de texte](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
+**Pour aller plus loin** : le stress-test de [Texte-03 — Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) reprend des cas issus de projets menés sur ce sujet. Un groupe peut proposer son propre cas au corpus, par une PR sur CoursIA.
+
 **Références** : [JSON Schema](https://json-schema.org/specification) · [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) · [Hypothesis](https://hypothesis.readthedocs.io/)
 
 ### A4 — Mémoire multimodale évaluable
