@@ -204,7 +204,7 @@ Comparer plusieurs moteurs sur des instructions d'édition contrôlées : modifi
 - **Extensions** : troisième moteur, métrique perceptuelle, interface de vote.
 - **Faisabilité** : service ComfyUI distant ou API image ; budget cible inférieur à 15 €. Plan B : corpus de sorties pré-générées.
 
-**CoursIA** : [Qwen Image Edit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-5-Edition-Image-Prompt-Python.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-1-Multi-Model-Comparison-Python.ipynb) · [Stable Diffusion 3.5](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/02-Advanced/02-3-Generation-Image-MMDiT.ipynb)
+**CoursIA** : [Qwen Image Edit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-5-Edition-Image-Prompt-Python.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-1-Multi-Model-Comparison-Python.ipynb) · [Stable Diffusion 3.5](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/02-Advanced/Image-02-3-Generation-Image-MMDiT-Python.ipynb)
 
 **Références** : [Qwen Image](https://github.com/QwenLM/Qwen-Image) · [CLIPScore](https://arxiv.org/abs/2104.08718) · [LPIPS](https://arxiv.org/abs/1801.03924)
 
@@ -746,7 +746,7 @@ Mesurer puis réduire les ressources consommées par une tâche GenAI sans dégr
 - **Extensions** : quantification, batching, cache, routage local/cloud.
 - **Faisabilité** : petits modèles et mesures logicielles ; budget inférieur à 10 €. Plan B : estimation énergétique documentée.
 
-**CoursIA** : [Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-11-Quantization-Python.ipynb) · [Performance Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/03-3-Performance-Optimization.ipynb)
+**CoursIA** : [Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-11-Quantization-Python.ipynb) · [Performance Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-3-Performance-Optimization-Python.ipynb)
 
 **Références** : [CodeCarbon](https://mlco2.github.io/codecarbon/) · [MLCO2 Impact](https://mlco2.github.io/impact/) · [Green Algorithms](https://www.green-algorithms.org/)
 
